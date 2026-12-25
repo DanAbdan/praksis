@@ -36,7 +36,9 @@ describe('parseTaskInput', () => {
     expect(res.dueTime).toBe('14:00');
     expect(res.category).toBe('Kuliah');
     expect(res.priority).toBe('Mendesak');
+    expect(res.title).toBe('Kumpulkan laporan basis data kelompok');
     expect(res.title.toLowerCase()).not.toContain('assalamualaikum');
+    expect(res.notes).toContain('Jangan lupa format PDF');
   });
 
   it('handles evening time phrases like jam 8 malam', () => {

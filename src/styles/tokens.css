@@ -147,14 +147,16 @@ textarea {
 
 @media (min-width: 520px) {
   .app-outer {
-    padding: 24px 16px;
+    padding: 20px 16px;
     align-items: center;
+    height: 100dvh;
+    overflow: hidden;
   }
 
   .app-frame {
-    min-height: 820px;
-    max-height: 880px;
-    height: min(860px, calc(100dvh - 48px));
+    min-height: 0;
+    height: min(844px, calc(100dvh - 40px));
+    max-height: 844px;
     border-radius: 32px;
     border: 1px solid var(--praksis-border-subtle);
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.14);

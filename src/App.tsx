@@ -50,6 +50,12 @@ export function App() {
   }, [user]);
 
   useEffect(() => {
+    window.scrollTo(0, 0);
+    const scroller = document.querySelector('.screen');
+    if (scroller) scroller.scrollTop = 0;
+  }, [screen]);
+
+  useEffect(() => {
     return () => {
       if (toastTimer.current !== null) window.clearTimeout(toastTimer.current);
     };
