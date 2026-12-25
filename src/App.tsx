@@ -219,7 +219,7 @@ export function App() {
           <>
             <header
               style={{
-                padding: '20px 20px 8px',
+                padding: 'calc(18px + env(safe-area-inset-top, 0px)) 20px 8px',
                 background: 'var(--praksis-bg-canvas)',
                 flexShrink: 0
               }}

@@ -2,7 +2,15 @@
 
 > *"Dari rencana jadi aksi."*
 
-Aplikasi to-do list dan manajemen tenggat waktu mobile-first (PWA) berbahasa Indonesia yang tenang, minimalis, dan tegas terhadap prioritas serta pengingat deadline.
+Aplikasi to-do list dan manajemen tenggat waktu **Android (APK)** berbasis Capacitor (serta versi web PWA) berbahasa Indonesia yang tenang, minimalis, dan tegas terhadap prioritas serta pengingat deadline.
+
+## Unduh & Instal APK Android
+
+1. Buka halaman **[Releases (`latest`)](https://github.com/DanAbdan/praksis/releases/tag/latest)**.
+2. Unduh file **`Praksis.apk`**.
+3. Ketuk file tersebut di HP Android Anda dan pilih **Instal** (izinkan instalasi dari sumber tidak dikenal jika diminta).
+
+APK dibangun otomatis menggunakan **GitHub Actions** ([`.github/workflows/build-apk.yml`](.github/workflows/build-apk.yml)) setiap kali ada pembaruan di branch `main`.
 
 ## Fitur Utama
 
