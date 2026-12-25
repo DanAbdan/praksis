@@ -1,0 +1,18 @@
+{
+  "name": "Praksis - Dari rencana jadi aksi",
+  "short_name": "Praksis",
+  "description": "Aplikasi to-do list dan manajemen tenggat waktu yang tenang, minimalis, dan tegas terhadap prioritas.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F8FA",
+  "theme_color": "#4F46E5",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
